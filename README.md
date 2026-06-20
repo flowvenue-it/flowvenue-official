@@ -29,6 +29,10 @@ Role-based permissions
 Dynamic field extraction for structured data
 Instant deployment across chat channels (WhatsApp included)
 
+🚀 Not just a conversational CRM
+
+Flowvenue is not limited to conversational CRM. It is a configurable process operating system where companies can model custom objects, business rules, deterministic workflows, approvals, integrations, runtime state and conversational interfaces. It can work as a standalone operational backend for vertical processes or as an orchestration layer on top of existing systems.
+
 🏗 High-Level Architecture
 
 Flowvenue is built on:
@@ -71,7 +75,9 @@ System integrators
 Salesforce partners
 AI consultants
 Agencies building automated back-office flows
-Contact us → https://www.flowvenue.com/contatti
+Contact us → https://www.flowvenue.com/programma-partner
+
+
 
 📜 License
 
